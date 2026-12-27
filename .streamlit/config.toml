@@ -1,0 +1,32 @@
+# DataViz AI theme and server settings
+# Keeping these in one place gives the app a consistent look on every device.
+
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F7FF"
+textColor = "#0F172A"
+linkColor = "#2563EB"
+borderColor = "#E5EAF3"
+baseRadius = "1rem"
+buttonRadius = "0.75rem"
+showWidgetBorder = true
+baseFontSize = 16
+chartCategoricalColors = [
+  "#2563EB",
+  "#7C3AED",
+  "#0D9488",
+  "#F59E0B",
+  "#EC4899",
+  "#0EA5E9",
+  "#4F46E5",
+  "#9333EA",
+]
+
+[server]
+# Uploads are limited to 25 MB to keep the free app lightweight.
+maxUploadSize = 25
+
+[browser]
+gatherUsageStats = false
